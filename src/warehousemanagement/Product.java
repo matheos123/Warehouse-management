@@ -102,8 +102,8 @@ public class Product {
         return STANDARD_HANDLING_FEE_RATE;
     }
 
-    @Override
-    public String toString() {
+  
+    public String display() {
         return String.format("%-8s | %-20s | %-14s | %-10s | %8d | %10.2f | %-12s",
                 id, name, category, getTypeName(), quantity, unitPrice, getDetails());
     }
